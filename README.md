@@ -149,27 +149,27 @@ Let us set
 ```
 and
 ```math
-\frac{\partial\theta}{\partial\xi} = \tau \frac{\mathrm{d}X}{\mathrm{d}\xi},
+\frac{\partial^2\theta}{\partial\xi^2} = \tau \frac{\mathrm{d}^2X}{\mathrm{d}\xi^2},
 \qquad 
-\frac{\partial^2\theta}{\partial\mathrm{Fo}^2} = X \frac{\mathrm{d}^2\tau}{\mathrm{d}\mathrm{Fo}^2}.
+\frac{\partial\theta}{\partial\mathrm{Fo}} = X \frac{\mathrm{d}\tau}{\mathrm{d}\mathrm{Fo}}.
 
 ```
 Substituting back in to the dimensionless heat equation, we have:
 ```math
-\tau X'= X \tau",
+\tau X"= X \tau',
 ```
 regrouping, we get:
 ```math
-\frac{X'}{X} = \frac{\tau"}{\tau}.
+\frac{X"}{X} = \frac{\tau'}{\tau}.
 ```
 Since neither side of equaiton depends on eachothers' independent variables, we conclude they are constants and set:
 ```math
-\frac{X'}{X} = -\lambda = \frac{\tau"}{\tau}
+\frac{X"}{X} = -\lambda = \frac{\tau'}{\tau}
 
 ```
 This results in:
 ```math
-x'  = -\lambda X , \qquad and \qquad \tau" = - \lambda \tau.
+x"  = -\lambda X , \qquad and \qquad \tau' = - \lambda \tau.
 ```
 
 Looking at the first equation, the possible and common solution is to have 
@@ -178,12 +178,12 @@ X(\xi)= e^{-\lambda \xi}, \qquad and \qquad X' = -\lambda e^{\lambda \xi}.
 ```
 Based on Euler's Formula :
 ```math
-e^{i\theta} = cos \theta + \mathrm{i} sin\theta
+e^{i\theta} = cos \theta + \mathrm{i} sin\theta,
 ```
+where i is the imagineary number: $i^2=-1
 X can be rewritten as :
 ```math
-X = cos \xi -\lambda sin \xi
-```
+X = cos \xi - sin(\lambda\xi)
 Now, we look at $\tau(\mathrm{Fo})$,
 THe possible solution is:
 ```math
