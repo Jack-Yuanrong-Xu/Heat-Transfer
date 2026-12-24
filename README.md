@@ -178,7 +178,7 @@ X(\xi)= e^{\sqrt{-\lambda}\xi}, \qquad and \qquad X" = -\lambda e^{\sqrt{-\lambd
 ```
 And for $\tau(\mathrm{Fo})$, the possible solution is:
 ```math
-\tau(\mathrm{Fo}) = e^{-\lambda}\mathrm{Fo}}, \qquad and \qquad \tau" = -\lambda e^{-\lambda\mathrm{Fo}}
+\tau(\mathrm{Fo}) = e^{-\lambda\mathrm{Fo}}, \qquad and \qquad \tau" = -\lambda e^{-\lambda\mathrm{Fo}}
 ```
 Based on Euler's Formula :
 ```math
