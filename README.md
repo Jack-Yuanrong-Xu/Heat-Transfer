@@ -211,7 +211,10 @@ X = Acos(\mu\xi)+ Bsin(\mu\xi)
 ```
 Applying the boundary conditions:
 ```math
-\theta(0,\mathrn{Fo}) = 0 \Rightarrow X(0)=0 \Rightarrow A(1)+B(0) = 0, \qquad since cos(0)=1 \quad and \quan sin(0)=0
+\theta(0,\mathrm{Fo}) = 0 \Rightarrow X(0)=0 \Rightarrow A(1)+B(0) = 0,
+```
+```math
+since cos(0)=1 \quad and \quad sin(0)=0
 ```
 Thus, 
 ```math
@@ -219,7 +222,10 @@ A = 0
 ```
 Since
 ```math
-\theta(1, \mathrm{F0})=0 \Rightarrow Acos(\mu)+Bsin(\mu) = 0 \Rightarrow Bsin(\mu) = 0, \qquad since A = 0 \Rightarrow Acos(\mu) = 0
+\theta(1, \mathrm{F0})=0 \Rightarrow Acos(\mu)+Bsin(\mu) = 0 \Rightarrow Bsin(\mu) = 0,
+```
+```math
+since A = 0 \Rightarrow Acos(\mu) = 0
 ```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
