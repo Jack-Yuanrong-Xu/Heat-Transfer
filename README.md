@@ -188,24 +188,39 @@ e^{i\theta} = cos \theta + \mathrm{i} sin\theta,
 where i is the imagineary number: $i^2=-1, \qquad i=\sqrt{-1} $
 we can set 
 ```math
-\lambda = k^2
+\lambda = \mu^2
 ```
 ```math
-\sqrt{-\lambda} = \sqrt{-k^2} = \pm\sqrt{-1}k
+\sqrt{-\lambda} = \sqrt{-\mu^2} = \pm\sqrt{-1}\mu
 ```
 ```math
-\sqrt{-\lambda} = \pm i k
+\sqrt{-\lambda} = \pm i \mu
 ```
 Thus:
 ```math
-X=e^{\pm i k \xi} = C_1 e^{ik\xi}+C_2 e^{-ik\xi}, and \tau = e^{-k^2 \mathrm{Fo}}
+X=e^{\pm i \mu \xi} = C_1 e^{i\mu\xi}+C_2 e^{-i\mu\xi}, and \tau = e^{-\mu^2 \mathrm{Fo}}
 ```
 
 Implementing Euler's formula:
 ```math
-X = C_1(cos(k\xi)+i sin(k\xi)) + C_2(cos(k\xi)-i sin(k\xi)), 
+X = C_1(cos(\mu\xi)+i sin(\mu\xi)) + C_2(cos(\mu\xi)-i sin(\mu\xi)), 
 ```
-
+becomes
+```math
+X = Acos(\mu\xi)+ Bsin(\mu\xi)
+```
+Applying the boundary conditions:
+```math
+\theta(0,\mathrn{Fo}) = 0 \Rightarrow X(0)=0 \Rightarrow A(1)+B(0) = 0, \qquad since cos(0)=1 \quad and \quan sin(0)=0
+```
+Thus, 
+```math
+A = 0
+```
+Since
+```math
+\theta(1, \mathrm{F0})=0 \Rightarrow Acos(\mu)+Bsin(\mu) = 0 \Rightarrow Bsin(\mu) = 0, \qquad since A = 0 \Rightarrow Acos(\mu) = 0
+```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
 2. https://www.math.toronto.edu/ivrii/PDE-textbook/Chapter4/S4.1.html
