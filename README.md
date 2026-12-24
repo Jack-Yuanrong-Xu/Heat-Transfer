@@ -172,27 +172,24 @@ This results in:
 x"  = -\lambda X , \qquad and \qquad \tau' = - \lambda \tau.
 ```
 
-Looking at the first equation, the possible and common solution is to have 
+The possible and common solution for $X(\xi)$ is to have:
 ```math
-X(\xi)= e^{-\lambda \xi}, \qquad and \qquad X' = -\lambda e^{\lambda \xi}.
+X(\xi)= e^{\sqrt{-\lambda}\xi}, \qquad and \qquad X" = -\lambda e^{\sqrt{-\lambda} \xi}.
+```
+And for $\tau(\mathrm{Fo})$, the possible solution is:
+```math
+\tau(\mathrm{Fo}) = e^{-\lambda}\mathrm{Fo}}, \qquad and \qquad \tau" = -\lambda e^{-\lambda\mathrm{Fo}}
 ```
 Based on Euler's Formula :
 ```math
 e^{i\theta} = cos \theta + \mathrm{i} sin\theta,
 ```
-where i is the imagineary number: $i^2=-1
-X can be rewritten as :
-```math
-X = cos \xi - sin(\lambda\xi)
-Now, we look at $\tau(\mathrm{Fo})$,
-THe possible solution is:
-```math
-\tau(\mathrm{Fo}) = e^{\sqrt{-\lambda}\mathrm{Fo}}, \qquad and \qquad \tau" = -\lambda e^{\sqrt{-\lambda}\mathrm{Fo}}
-```
-To deal with $\sqrt{-\lambda}$, we can set:
+where i is the imagineary number: $i^2=-1,
+and to deal with $\sqrt{-\lambda}$, we can set:
 ```math
 \sqrt{-\lambda} = k, and -\lambda = k^2.
 ```
+
 Implementing Euler's Formula again, we have:
 ```math
 \tau = cos \mathrm{Fo} + \mathrm{k} sin \mathrm{Fo}
