@@ -180,20 +180,32 @@ And for $\tau(\mathrm{Fo})$, the possible solution is:
 ```math
 \tau(\mathrm{Fo}) = e^{-\lambda\mathrm{Fo}}, \qquad and \qquad \tau' = -\lambda e^{-\lambda\mathrm{Fo}}
 ```
+
 Based on Euler's Formula :
 ```math
 e^{i\theta} = cos \theta + \mathrm{i} sin\theta,
 ```
-where i is the imagineary number: $i^2=-1,
-and to deal with $\sqrt{-\lambda}$, we can set:
+where i is the imagineary number: $i^2=-1, \qquad i=\sqrt{-1} $
+we can set 
 ```math
-\sqrt{-\lambda} = k, and -\lambda = k^2.
+\lambda = k^2
+```
+```math
+\sqrt{-\lambda} = \sqrt{-k^2} = \pm\sqrt{-1}k
+```
+```math
+\sqrt{-\lambda} = \pm i k
+```
+Thus:
+```math
+X=e^{\pm i k \xi} = C_1 e^{ik\xi}+C_2 e^{-ik\xi}, and \tau = e^{-k^2 \mathrm{Fo}}
 ```
 
-Implementing Euler's Formula again, we have:
+Implementing Euler's formula:
 ```math
-\tau = cos \mathrm{Fo} + \mathrm{k} sin \mathrm{Fo}
+X = C_1(cos(k\xi)+i sin(k\xi)) + C_2(cos(k\xi)-i sin(k\xi)), 
 ```
+
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
 2. https://www.math.toronto.edu/ivrii/PDE-textbook/Chapter4/S4.1.html
