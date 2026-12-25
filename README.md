@@ -231,9 +231,8 @@ Thus,
 ```math
 B \sin(\mu) = 0,
 ```
-since
 ```math
-\sin(n\pi)=0, where \quad n = 1,2,3...,
+since \quad \sin(n\pi)=0, where \quad n = 1,2,3...,
 ```
 ```math
 \mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi.
