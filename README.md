@@ -183,7 +183,7 @@ And for $\tau(\mathrm{Fo})$, the possible solution is:
 
 Based on Euler's Formula :
 ```math
-e^{i\theta} = cos \theta + \mathrm{i} sin\theta,
+e^{i\theta} = \cos\theta + \mathrm{i} \sin\theta,
 ```
 where i is the imagineary number: $i^2=-1, \qquad i=\sqrt{-1} $
 we can set 
@@ -203,17 +203,17 @@ X=e^{\pm i \mu \xi} = C_1 e^{i\mu\xi}+C_2 e^{-i\mu\xi}, and \tau = e^{-\mu^2 \ma
 
 Implementing Euler's formula:
 ```math
-X = C_1(cos(\mu\xi)+i sin(\mu\xi)) + C_2(cos(\mu\xi)-i sin(\mu\xi)), 
+X = C_1(\cos(\mu\xi)+i \sin(\mu\xi)) + C_2(\cos(\mu\xi)-i\sin(\mu\xi)), 
 ```
 becomes
 ```math
-X = Acos(\mu\xi)+ Bsin(\mu\xi)
+X = A\cos(\mu\xi)+ B\sin(\mu\xi)
 ```
 Applying the boundary conditions:
 ```math
 \theta(0,\mathrm{Fo}) = 0 \Rightarrow X(0)=0 \Rightarrow A(1)+B(0) = 0,
 ```
-since $\quad cos(0)=1 \quad and \quad sin(0)=0$
+since $\quad \cos(0)=1 \quad and \quad \sin(0)=0$
 
 Thus, 
 ```math
@@ -221,13 +221,23 @@ A = 0
 ```
 And
 ```math
-\theta(1, \mathrm{F0})=0 \Rightarrow Acos(\mu)+Bsin(\mu) = 0,
+\theta(1, \mathrm{Fo})=0 \Rightarrow A\cos(\mu(1))+B\sin(\mu(1)) = 0,
 ```
-since $\quad A = 0 \Rightarrow Acos(\mu) = 0$,
+since $\quad A = 0 \Rightarrow A\cos(\mu(1)) = 0$,
 Thus,
 
 ```math
 Bsin(\mu) = 0,
+```
+Since $\sin(n*\pi)=0, where n = 1,2,3...$,
+```math
+\mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi
+```
+
+These result in $\theta(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow \theta(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot e^{-\mu^2\mathrm{Fo}} $
+And
+```math
+\theta(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{(n\pi)^2\mathrm{Fo}}
 ```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
