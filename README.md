@@ -229,16 +229,17 @@ since \quad A = 0 \Rightarrow A\cos(\mu(1)) = 0,
 Thus,
 
 ```math
-Bsin(\mu) = 0,
+B \sin(\mu) = 0,
 ```
+since
 ```math
-Since \sin(n\pi)=0, where \quad n = 1,2,3...,
+\sin(n\pi)=0, where \quad n = 1,2,3...,
 ```
 ```math
 \mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi.
 ```
-
 These result in 
+
 ```math
 \theta(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow \theta(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot e^{-\mu^2\mathrm{Fo}}.
 ```
