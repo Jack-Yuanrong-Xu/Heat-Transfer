@@ -223,18 +223,25 @@ And
 ```math
 \theta(1, \mathrm{Fo})=0 \Rightarrow A\cos(\mu(1))+B\sin(\mu(1)) = 0,
 ```
-since $\quad A = 0 \Rightarrow A\cos(\mu(1)) = 0$,
+```math
+since \quad A = 0 \Rightarrow A\cos(\mu(1)) = 0,
+```
 Thus,
 
 ```math
 Bsin(\mu) = 0,
 ```
-Since $\sin(n*\pi)=0, where n = 1,2,3...$,
 ```math
-\mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi
+Since \sin(n\pi)=0, where \quad n = 1,2,3...,
+```
+```math
+\mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi.
 ```
 
-These result in $\theta(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow \theta(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot e^{-\mu^2\mathrm{Fo}} $
+These result in 
+```math
+\theta(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow \theta(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot e^{-\mu^2\mathrm{Fo}}.
+```
 And
 ```math
 \theta(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{(n\pi)^2\mathrm{Fo}}
