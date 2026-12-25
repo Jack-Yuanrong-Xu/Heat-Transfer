@@ -223,7 +223,7 @@ And
 ```math
 \theta(1, \mathrm{F0})=0 \Rightarrow Acos(\mu)+Bsin(\mu) = 0,
 ```
-since $A = 0 \Rightarrow Acos(\mu) = 0$,
+since $\quad A = 0 \Rightarrow Acos(\mu) = 0$,
 Thus,
 
 ```math
@@ -233,4 +233,5 @@ Bsin(\mu) = 0,
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
 2. https://www.math.toronto.edu/ivrii/PDE-textbook/Chapter4/S4.1.html
 3. https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/d11b374a85c3fde55ec971fe587f8a50_heateqni.pdf
-4. 
+4. https://www.seu.ac.lk/jsc/publication/v5n1/paper1.pdf
+-
