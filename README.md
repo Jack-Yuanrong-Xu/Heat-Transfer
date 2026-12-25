@@ -185,7 +185,7 @@ Based on Euler's Formula :
 ```math
 e^{i\theta} = \cos\theta + \mathrm{i} \sin\theta,
 ```
-where i is the imagineary number: $i^2=-1, \qquad i=\sqrt{-1} $
+where i is the imagineary number: $i^2=-1, \qquad i=\sqrt{-1} $,
 we can set 
 ```math
 \lambda = \mu^2
@@ -194,7 +194,7 @@ we can set
 \sqrt{-\lambda} = \sqrt{-\mu^2} = \pm\sqrt{-1}\mu
 ```
 ```math
-\sqrt{-\lambda} = \pm i \mu
+\pm \sqrt{-\lambda} = \pm i \mu
 ```
 Thus:
 ```math
@@ -231,8 +231,13 @@ Thus,
 ```math
 B \sin(\mu) = 0,
 ```
+To avoid trivial solution where $B=0$, we use eigenvalues and eigenfunctions:
 ```math
 since \quad \sin(n\pi)=0, where \quad n = 1,2,3...,
+```
+then,
+```math
+\mu(1) = 0,
 ```
 ```math
 \mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi.
@@ -246,6 +251,7 @@ And
 ```math
 \theta(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{(n\pi)^2\mathrm{Fo}}
 ```
+
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
 2. https://www.math.toronto.edu/ivrii/PDE-textbook/Chapter4/S4.1.html
