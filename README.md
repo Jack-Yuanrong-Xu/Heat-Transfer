@@ -285,7 +285,7 @@ C_m = \frac{2(1-\cos(m\pi))}{m\pi} = \begin{cases} \frac{4}{m\pi}, & m (odd); \\
 ```
 Thus, combining IC $\theta = 1$ the equation becomes:
 ```math
-\theta(\xi,\mathrm{Fo}) = \sum_{n=1,3,5,...}^{\infty}\frac{4}{n\pi}\sin(n\pi\xi)e^{-n^2\pi^2Fo}
+\theta(\xi,\mathrm{Fo}) = \sum_{n=1,3,5,\dots}^{\infty}\frac{4}{n\pi}\sin(n\pi\xi)e^{-n^2\pi^2Fo}
 ```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
