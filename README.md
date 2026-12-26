@@ -262,7 +262,7 @@ Based on the Orthogonality of sine function:
 ```math
 \int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2}, & if & n=m; \\ 0, & if & n\neq m. \end{cases}
 ```
-We multiply each side of the equation by $\sin{(\pi\xi)$ and then integrate from $0 \quad to \quad 1$ (note that L = 1 in this case):
+We multiply each side of the equation by $\sin(\pi\xi)$ and then integrate from $0 \quad to \quad 1$ (note that L = 1 in this case):
 ```math
 \int_{0}^{1}\sin(m\pi\xi)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)d\xi \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)d\xi
 ```
@@ -274,7 +274,7 @@ Based on the identity:
 ```
 where $\delta _{mn}$ is the Kronecker delta: 
 ```math
-\delta_{mn} = \begin{cases} 1, & n=m; \\ 0, n \neq m. \end{cases}
+\delta_{mn} = \begin{cases} 1, & n=m; \\ 0, & n \neq m. \end{cases}
 ```
 ```math
 \frac{1-\cos(m\pi)}{m\pi} = \frac{C_m}{2}
