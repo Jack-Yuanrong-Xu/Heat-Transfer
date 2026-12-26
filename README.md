@@ -247,24 +247,37 @@ These result in the dimensionless equation at each node to be:
 {\theta}_n(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow {\theta}_n(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot Ce^{-\mu^2\mathrm{Fo}}.
 ```
 ```math
-\theta_n(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{(n\pi)^2\mathrm{Fo}}
+\theta_n(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{-(n\pi)^2\mathrm{Fo}}
 ```
 And the equation using superposition is: 
 ```math
 \theta(\xi,\mathrm{Fo}) = \sum_{n=1}^{\infty}C_n\sin(n\pi\xi)e^{-n^2\pi^2Fo}
 ```
-Applying Initial Condition where $\mathrm{Fo}=0, \theta(\xi,0)=1$, the resulting Fourier sine series of constant function "1" is:
+Applying Initial Condition where $\mathrm{Fo}=0, \quad \theta(\xi,0)=1$, the resulting Fourier sine series of constant function "1" is:
 ```math
-\theta(\xi,\mathrm{Fo}) = \sum_{n=1}^{\infty}C_n\sin(n\pi\xi)e^{-n^2\pi^2Fo}=1
+\theta(\xi,\mathrm{Fo}) = \sum_{n=1}^{\infty}C_n\sin(n\pi\xi)=1
 
 ```
 Based on the Orthogonality of sine function:
 ```math
-\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2} & if & n=m \\ 0 & if & n\neq m \end{cases}
+\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2}, & if & n=m; \\ 0, & if & n\neq m. \end{cases}
 ```
-We multiply each side of the equation by $\sin{m\pi\xi}$ and then integrate from $0 to 1$:
+We multiply each side of the equation by $\sin{(\pi\xi)$ and then integrate from $0 \quad to \quad 1$ (note that L = 1 in this case):
 ```math
-\int_{0}^{1}\sin(m\pi\xi)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx
+\int_{0}^{1}\sin(m\pi\xi)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)d\xi \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)d\xi
+```
+Based on the identity:
+```math
+\int\sin(cx)dx = -\frac{\cos(cx)}{c}, where c is a constant, \\
+
+\frac{1-\cos(m\pi)}{m\pi} = \sum_{n=1}^{\infty}C_n\frac{1}{2}d\delta _{mn},
+```
+where $\delta _{mn}$ is the Kronecker delta: 
+```math
+\delta_{mn} = \begin{cases} 1, & n=m; \\ 0, n \neq m. \end{cases}
+```
+```math
+\frac{1-\cos(m\pi)}{m\pi} = \frac{C_m}{2}
 ```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
