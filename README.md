@@ -267,9 +267,9 @@ We multiply each side of the equation by $\sin(\pi\xi)$ and then integrate from 
 \int_{0}^{1}\sin(m\pi\xi)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)d\xi \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)d\xi
 ```
 Based on the identity:
-```math
-\int\sin(cx)dx = -\frac{\cos(cx)}{c}, where c is a constant, \\
 
+$\int\sin(cx)dx = -\frac{\cos(cx)}{c}$, where c is a constant,
+```math
 \frac{1-\cos(m\pi)}{m\pi} = \sum_{n=1}^{\infty}C_n\frac{1}{2}d\delta _{mn},
 ```
 where $\delta _{mn}$ is the Kronecker delta: 
