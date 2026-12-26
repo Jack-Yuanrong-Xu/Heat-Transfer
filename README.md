@@ -198,7 +198,7 @@ we can set
 ```
 Thus:
 ```math
-X=e^{\pm i \mu \xi} = C_1 e^{i\mu\xi}+C_2 e^{-i\mu\xi}, and \tau = e^{-\mu^2 \mathrm{Fo}}
+X=e^{\pm i \mu \xi} = C_1 e^{i\mu\xi}+C_2 e^{-i\mu\xi}, and \quad \tau = Ce^{-\mu^2 \mathrm{Fo}}
 ```
 
 Implementing Euler's formula:
@@ -242,19 +242,34 @@ then,
 ```math
 \mu=\frac{n\pi}{1} \Rightarrow \mu = n\pi.
 ```
-These result in 
-
+These result in the dimensionless equation at each node to be: 
 ```math
-\theta(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow \theta(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot e^{-\mu^2\mathrm{Fo}}.
+{\theta}_n(\xi,\mathrm{Fo})= X(\xi)\tau(\mathrm{Fo}) \Rightarrow {\theta}_n(\xi, \mathrm{Fo}) = B\sin(\mu\xi)\cdot Ce^{-\mu^2\mathrm{Fo}}.
 ```
-And
 ```math
-\theta(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{(n\pi)^2\mathrm{Fo}}
+\theta_n(\xi,\mathrm{Fo}) = b_n \sin(n\pi\xi)\cdot e^{(n\pi)^2\mathrm{Fo}}
 ```
+And the equation using superposition is: 
+```math
+\theta(\xi,\mathrm{Fo}) = \sum_{n=1}^{\infty}C_n\sin(n\pi\xi)e^{-n^2\pi^2Fo}
+```
+Applying Initial Condition where $\mathrm{Fo}=0, \theta(\xi,0)=1$, the resulting Fourier sine series of constant function "1" is:
+```math
+\theta(\xi,\mathrm{Fo}) = \sum_{n=1}^{\infty}C_n\sin(n\pi\xi)e^{-n^2\pi^2Fo}=1
 
+```
+Based on the Orthogonality of sine function:
+```math
+\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2} & if n=m \\ 0 & if n\neqm
+```
+We multiply each side of the equation by $\sin{m\pi\xi}$ and then integrate from $0 to 1$:
+```math
+\int_{0}^{1}\sin(m\pi\xk)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx
+```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
 2. https://www.math.toronto.edu/ivrii/PDE-textbook/Chapter4/S4.1.html
 3. https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/d11b374a85c3fde55ec971fe587f8a50_heateqni.pdf
 4. https://www.seu.ac.lk/jsc/publication/v5n1/paper1.pdf
--
+5. https://tutorial.math.lamar.edu/Classes/DE/PeriodicOrthogonal.aspx
+6. https://people.uncw.edu/hermanr/pde1/NumHeatEqn.pdf
