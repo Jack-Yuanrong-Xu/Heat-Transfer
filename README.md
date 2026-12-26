@@ -260,11 +260,11 @@ Applying Initial Condition where $\mathrm{Fo}=0, \theta(\xi,0)=1$, the resulting
 ```
 Based on the Orthogonality of sine function:
 ```math
-\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2} & if n=m \\ 0 & if n\neqm \end{cases}
+\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2} & if n=m \\ 0 & if n\neq m \end{cases}
 ```
 We multiply each side of the equation by $\sin{m\pi\xi}$ and then integrate from $0 to 1$:
 ```math
-\int_{0}^{1}\sin(m\pi\xk)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx
+\int_{0}^{1}\sin(m\pi\xi)\cdot{1}=\int_{0}^{1}\sum_{n=1}^{\infty}C_n\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx \Rightarrow \sum_{n=1}^{\infty}C_n\int_{0}^{1}\sin(n\pi\xi)\cdot\sin(m\pi\xi)dx
 ```
 ## Bibliography
 1. https://math.libretexts.org/Bookshelves/Differential_Equations/Differential_Equations_for_Engineers_%28Lebl%29/4%3A_Fourier_series_and_PDEs/4.06%3A_PDEs_separation_of_variables_and_the_heat_equation
