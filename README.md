@@ -281,7 +281,7 @@ where $\delta _{mn}$ is the Kronecker delta:
 ```
 So,
 ```math
-C_m = \frac{2(1-\cos(m\pi))}{m\pi} = \begin{cases} \frac{4}{m\pi}, & m (odd); \\ 0, & m (even)
+C_m = \frac{2(1-\cos(m\pi))}{m\pi} = \begin{cases} \frac{4}{m\pi}, & m (odd); \\ 0, & m (even) \end{cases}
 ```
 Thus, combining IC $\theta = 1$ the equation becomes:
 ```math
