@@ -260,7 +260,7 @@ Applying Initial Condition where $\mathrm{Fo}=0, \theta(\xi,0)=1$, the resulting
 ```
 Based on the Orthogonality of sine function:
 ```math
-\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2} & if n=m \\ 0 & if n\neq m \end{cases}
+\int_{0}^{L}\sin(\frac{n\pi x}{L})\sin(\frac{m\pi x}{L})dx = \begin{cases} \frac{L}{2} & if & n=m \\ 0 & if & n\neq m \end{cases}
 ```
 We multiply each side of the equation by $\sin{m\pi\xi}$ and then integrate from $0 to 1$:
 ```math
