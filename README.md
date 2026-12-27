@@ -3,6 +3,11 @@ Heat Transfer Setup
 ## Purpose
 Simulate 1-D Transient Heat Transfer using numerical methods and plot out the results
 
+## Theory
+- [Governing equation and assumptions](docs/01-governnig-equation.md)
+- [Nondimensionalization and the Fourier number](docs/02-nondimensionalization.md)
+- [Analytical solution by separation of variables](docs/03-analytical-solution.md)
+
 ## Governing Equation
 The 1-D governing heat equation is:
 ```math
