@@ -6,7 +6,9 @@
 ```
 Left-side Approximation:
 ```math
-\frac{\partial\theta}{\partial\mathrm{Fo}} = \lim_{\Delta\mathrm{Fo}\to\infty}\frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}}\\
+\frac{\partial\theta}{\partial\mathrm{Fo}} = \lim_{\Delta\mathrm{Fo}\to\infty}\frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}}
+```
+```math
 \frac{\partial\theta}{\partial\mathrm{Fo}} \approx frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}}
 ```
 Right-side Approximation:
