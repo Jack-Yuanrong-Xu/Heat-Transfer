@@ -62,5 +62,5 @@ The initial condition can be written as:
 ```
 and the fixed temperature boundary condition equations, which are Dirichlet BCs, can be written as:
 ```math
-\theta_{0,j} = 0, \quad & \quad \theta_{1,j} = 0.
+\theta_{0,j} = 0, \qquad \theta_{1,j} = 0.
 ```
