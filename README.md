@@ -7,6 +7,7 @@ Simulate 1-D Transient Heat Transfer using numerical methods and plot out the re
 - [Governing equation and assumptions](docs/01-governnig-equation.md)
 - [Nondimensionalization and the Fourier number](docs/02-nondimensionalization.md)
 - [Analytical solution by separation of variables](docs/03-analytical-solution.md)
+- [Numerical solution by discretization](docs/04-numerical-solution.md)
 
 ## Governing Equation
 The 1-D governing heat equation is:
@@ -31,3 +32,5 @@ The analytical solution to the nondimensionalized equation is:
 4. https://www.seu.ac.lk/jsc/publication/v5n1/paper1.pdf
 5. https://tutorial.math.lamar.edu/Classes/DE/PeriodicOrthogonal.aspx
 6. https://people.uncw.edu/hermanr/pde1/NumHeatEqn.pdf
+7. https://upcommons.upc.edu/server/api/core/bitstreams/0b80b5a8-de5f-4aec-8da6-ce31a8bc57af/content
+

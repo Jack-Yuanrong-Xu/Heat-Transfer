@@ -39,9 +39,28 @@ The approximation for $\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})$ is:
 ```math
 \theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo}) \approx \theta(\xi,\mathrm{Fo}) + \frac{\Delta\mathrm{Fo}}{\Delta\xi^2}(\theta_\xi(\xi+\Delta\xi,\mathrm{Fo}) - 2\theta(\xi,\mathrm{Fo})+\theta(\xi-\Delta\xi,\mathrm{Fo}))
 ```
-Domain of the solution: $\xi \in (a,b)$
+Domain of the solution: $\xi \in (a,b)$.
 Thus,
 ```math
 \Delta\xi = \frac{b-a}{N}
 ```
-where $a = 0, b = 1$ and $ N = Number of steps$
+where $a = 0, b = 1$ and $ N = Number of steps$ \\
+And,
+```math
+\Delta\mathrm{Fo} = \frac{\mathrm{Fo}_end - 0}{Nt},
+```
+where $\mathrm{Fo}_end$ is set end point and $Nt = Number of time steps$.
+\\
+And the total number of position and time steps can be represented by a grid of points $(\xi_i, \mathrm{Fo}_j)
+For approximate values of $\theta(\xi,\mathrm{Fo})$ at specific $\xi$ &$\mathrm{Fo}$ values, the approximate solution can then be written as:
+```math
+\theta_{i,j+1} \approx \theta_{i,j} + r (\theta_{i+1,j}-2\theta_{i,j}+\theta_{i-1,j}).
+```
+The initial condition can be written as:
+```math
+\theta_[i,0] = 1,
+```
+and the fixed temperature boundary condition equations, which are Dirichlet BCs, can be written as:
+```math
+\theta_{0,j} = 0, \quad & \quad \theta_{1,j} = 0.
+```
