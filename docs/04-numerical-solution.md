@@ -25,5 +25,23 @@ Apply this approximation to $\theta$ evaluated at both $\xi = \xi$, and $\xi = \
 ```
 Substituting into:
 ```math
-\frac{\partial^2\theta}{\partial\xi^2}=\frac{\theta_\xi(\xi+\Delta\xi,\mathrm{Fo})-\theta_\xi(\xi,\mathrm{Fo})}{\Delta\xi}
+\frac{\partial^2\theta}{\partial\xi^2} \approx \frac{\theta_\xi(\xi+\Delta\xi,\mathrm{Fo})-\theta_\xi(\xi,\mathrm{Fo})}{\Delta\xi}
 ```
+We obtain the central difference for $\frac{\partial^2\theta}{\partial\xi^2}$:
+```math
+\frac{\partial^2\theta}{\partial\xi^2} \approx \frac{\theta_\xi(\xi+\Delta\xi,\mathrm{Fo}) - 2\theta(\xi,\mathrm{Fo})+\theta(\xi-\Delta\xi,\mathrm{Fo})}{\Delta\xi^2}
+```
+The dimensionless heat equation in discretized form is:
+```math
+\frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}} \approx \frac{\theta_\xi(\xi+\Delta\xi,\mathrm{Fo}) - 2\theta(\xi,\mathrm{Fo})+\theta(\xi-\Delta\xi,\mathrm{Fo})}{\Delta\xi^2}
+```
+The approximation for $\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})$ is:
+```math
+\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo}) \approx \theta(\xi,\mathrm{Fo}) + \frac{\Delta\mathrm{Fo}}{\Delta\xi^2}(\theta_\xi(\xi+\Delta\xi,\mathrm{Fo}) - 2\theta(\xi,\mathrm{Fo})+\theta(\xi-\Delta\xi,\mathrm{Fo}))
+```
+Domain of the solution: $\xi \le (a,b)$
+Thus,
+```math
+\Delta\xi = \frac{b-a}{N}
+```
+where $a = 0, b = 1$ and $ N = Number of steps$
