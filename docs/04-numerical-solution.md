@@ -44,7 +44,7 @@ Thus,
 ```math
 \Delta\xi = \frac{b-a}{N}
 ```
-where $a = 0, b = 1$ and $ N = Number of steps$ \\
+where $a = 0, b = 1$ and $N$ = Number of steps,  
 And,
 ```math
 \Delta\mathrm{Fo} = \frac{\mathrm{Fo}_end - 0}{Nt},
