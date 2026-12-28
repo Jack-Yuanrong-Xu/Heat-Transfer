@@ -12,7 +12,7 @@ Left-side Approximation with forward Euler:
 \frac{\partial\theta}{\partial\mathrm{Fo}} \approx \frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}}
 ```
 Right-side Approximation:
-In order to find the second derivative $\theta_\xi\xi (\frac{\partial^2\theta}{\partial\xi^2})$
+In order to find the second derivative $\theta_{\xi\xi} (\frac{\partial^2\theta}{\partial\xi^2})$
 ```math
 \frac{\partial\theta}{\partial\xi} \approx \frac{\theta(\xi+\Delta\xi,\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\xi}
 ```
