@@ -103,6 +103,8 @@ def main():
         theta_all[i, :] = analytical_solution(xi, f, n_terms)
     if Fo[0] == 0:
         theta_all[0, :] = 1.0 # initial condition
+        theta_all[0, 0] = 0.0 # boundary condition at xi=0
+        theta_all[0, -1] = 0.0 # boundary condition at xi=1
     print (theta_all);
     plot_solution(xi, Fo, theta_all);
     T = T_analytical(theta_all, T_i, T_inf);

@@ -1,17 +1,18 @@
 ## Euler (for Numerical Solution)
 
-**Governing Equation**\
+**Governing Equation**
 ```math
 \frac{\partial\theta}{\partial\mathrm{Fo}} = \frac{\partial^2\theta}{\partial\mathrm{Fo}^2}
 ```
-Left-side Approximation with forward Euler:
+**Explicit forward-time, centered=space (FTCS) scheme**
+Left-side (Time derivative) Approximation with forward Euler:
 ```math
 \frac{\partial\theta}{\partial\mathrm{Fo}} = \lim_{\Delta\mathrm{Fo}\to\infty}\frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}}
 ```
 ```math
 \frac{\partial\theta}{\partial\mathrm{Fo}} \approx \frac{\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\mathrm{Fo}}
 ```
-Right-side Approximation:
+Right-side (Space derivative) Approximation with cenr=tral difference:
 In order to find the second derivative $\theta_{\xi\xi} (\frac{\partial^2\theta}{\partial\xi^2})$
 ```math
 \frac{\partial\theta}{\partial\xi} \approx \frac{\theta(\xi+\Delta\xi,\mathrm{Fo})-\theta(\xi,\mathrm{Fo})}{\Delta\xi}
@@ -49,9 +50,9 @@ And,
 ```math
 \Delta\mathrm{Fo} = \frac{\mathrm{Fo}_{end} - 0}{Nt},
 ```
-where $\mathrm{Fo}_end$ is set end point and $Nt$ is the number of time steps.  
+where $\mathrm{Fo}_{end}$ is set end point and $Nt$ is the number of time steps.  
 And the total number of position and time steps can be represented by a grid of points $(\xi_i, \mathrm{Fo}_j)$.  
-For approximate values of $\theta(\xi,\mathrm{Fo})$ at specific $\xi$ &$\mathrm{Fo}$ values, the approximate solution can then be written as:
+For approximate values of $\theta(\xi,\mathrm{Fo})$ at specific $\xi$ & $\mathrm{Fo}$ values, the approximate solution can then be written as:
 ```math
 \theta_{i,j+1} \approx \theta_{i,j} + r (\theta_{i+1,j}-2\theta_{i,j}+\theta_{i-1,j}).
 ```
