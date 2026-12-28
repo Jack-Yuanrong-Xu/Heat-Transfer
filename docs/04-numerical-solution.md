@@ -47,7 +47,7 @@ Thus,
 where $a = 0, b = 1$ and $N$ = Number of steps,  
 And,
 ```math
-\Delta\mathrm{Fo} = \frac{\mathrm{Fo}_end - 0}{Nt},
+\Delta\mathrm{Fo} = \frac{\mathrm{Fo}_{end} - 0}{Nt},
 ```
 where $\mathrm{Fo}_end$ is set end point and $Nt$ is the number of time steps.  
 And the total number of position and time steps can be represented by a grid of points $(\xi_i, \mathrm{Fo}_j)$.  
