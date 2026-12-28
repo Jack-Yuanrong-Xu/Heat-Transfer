@@ -49,16 +49,16 @@ And,
 ```math
 \Delta\mathrm{Fo} = \frac{\mathrm{Fo}_end - 0}{Nt},
 ```
-where $\mathrm{Fo}_end$ is set end point and $Nt = Number of time steps$.
-\\
-And the total number of position and time steps can be represented by a grid of points $(\xi_i, \mathrm{Fo}_j)
+where $\mathrm{Fo}_end$ is set end point and $Nt$ is the number of time steps.  
+And the total number of position and time steps can be represented by a grid of points $(\xi_i, \mathrm{Fo}_j)$.  
 For approximate values of $\theta(\xi,\mathrm{Fo})$ at specific $\xi$ &$\mathrm{Fo}$ values, the approximate solution can then be written as:
 ```math
 \theta_{i,j+1} \approx \theta_{i,j} + r (\theta_{i+1,j}-2\theta_{i,j}+\theta_{i-1,j}).
 ```
+where $r = \frac{\Delta\mathrm{Fo}}{\Delta\xi^2}$
 The initial condition can be written as:
 ```math
-\theta_[i,0] = 1,
+\theta_{i,0} = 1,
 ```
 and the fixed temperature boundary condition equations, which are Dirichlet BCs, can be written as:
 ```math
