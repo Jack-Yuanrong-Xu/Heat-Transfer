@@ -39,7 +39,7 @@ The approximation for $\theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo})$ is:
 ```math
 \theta(\xi,\mathrm{Fo}+\Delta\mathrm{Fo}) \approx \theta(\xi,\mathrm{Fo}) + \frac{\Delta\mathrm{Fo}}{\Delta\xi^2}(\theta_\xi(\xi+\Delta\xi,\mathrm{Fo}) - 2\theta(\xi,\mathrm{Fo})+\theta(\xi-\Delta\xi,\mathrm{Fo}))
 ```
-Domain of the solution: $\xi \le (a,b)$
+Domain of the solution: $\xi \in (a,b)$
 Thus,
 ```math
 \Delta\xi = \frac{b-a}{N}
