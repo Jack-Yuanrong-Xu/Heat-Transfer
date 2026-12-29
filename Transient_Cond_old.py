@@ -2,13 +2,13 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-n = 20
-nt = 300
+n = 8
+nt = 400
 
 Fo_end = 0.4 # index of last time step Fo to compute
 
-xi = np.linspace(0, 1, n)  # dimensionless position
-Fo = np.linspace(0, Fo_end, nt)  # dimensionless time
+xi = np.linspace(0, 1, n+1)  # dimensionless position
+Fo = np.linspace(0, Fo_end, nt+1)  # dimensionless time
 r = Fo[1]/xi[1]**2 # stability criterion <= 0.5
 
 
@@ -24,18 +24,19 @@ def plot_theta_distribution(xi, Fo, theta):
     plt.show()
 
 def main():
-    theta = np.zeros((nt, n)) # rows = time, columns = position
+    theta = np.zeros((nt+1, n+1)) # rows = time, columns = position
     theta[0,:] = 1 # IC
     theta[:,0] = 0 # BC 
     theta[:,-1] = 0 # BC
 
-    for j in range(0, nt-1):
-        for i in range(1, n-1):
+    for j in range(0, nt):
+        for i in range(1, n):
             theta[j+1,i] = theta[j,i] + r*(theta[j,i+1] - 2*theta[j,i] + theta[j,i-1])
 
-    print(f"r = {r:.2f}")
+    print(f"r = {r:.4f}")
     #print(theta)
     plot_theta_distribution(xi, Fo, theta)
+    
 
 if __name__ == "__main__":
     main()
