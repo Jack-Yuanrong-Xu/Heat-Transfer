@@ -22,6 +22,7 @@ def FTCS_num_sol(N, dFo, nt):
     theta[0,:] = 1 # IC
     theta[:,0] = 0 # BC 
     theta[:,-1] = 0 # BC
+    #comments: here, we have set IC and BC before the iterations.
 
     for j in range(0, nt):
         for i in range(1, N):

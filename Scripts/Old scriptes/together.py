@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # For analytial solution
-n_a = 30
+n_a = 500
 nt_a = 500
 
 xi_a = np.linspace(0, 1, n_a)  # dimensionless position
@@ -11,8 +11,8 @@ Fo_a = np.linspace(0, 0.2, nt_a)  # dimensionless time
 n_terms = 5
 
 # For numerical solution
-n = 30
-nt = 500
+n = 10
+nt = 100
 
 xi = np.linspace(0, 1, n)  # dimensionless position
 Fo = np.linspace(0, 0.2, nt)  # dimensionless time
@@ -51,7 +51,7 @@ def plot_sol(theta_a, theta_n, Fo):
     plt.figure(figsize=(10,6))
     plt.title('Comparison of Analytical and Numerical Solutions')
     for j in range(0, len(Fo), max(1, len(Fo)//10)):  # plot at most 10 time steps
-        plt.plot(xi, theta_a[j,:], label=f"Analytical Fo = {Fo[j]:.3f}")
+        plt.plot(xi_a, theta_a[j,:], label=f"Analytical Fo = {Fo[j]:.3f}")
         plt.plot(xi, theta_n[j,:], '--', label=f"Numerical Fo = {Fo[j]:.3f}")
     plt.xlabel(r'Dimensionless Position ($\xi$)')
     plt.ylabel(r'Dimensionless Temperature ($\theta$)')
