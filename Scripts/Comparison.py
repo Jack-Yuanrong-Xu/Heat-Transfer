@@ -21,7 +21,7 @@ dFo = r * dxi**2
 nt  = int(np.ceil(Fo_end / dFo))
 
 # For analytical solution
-xi_fine = np.linspace(0, 1, 500)  # fine grid for plotting
+xi_fine = np.linspace(0, 1, 500)  # fin6e grid for plotting
 
 def plot_sol(xi_fine, theta_a, xi, theta_n, Fo_actual):
     plt.figure(figsize=(10,6))
@@ -36,9 +36,6 @@ def plot_sol(xi_fine, theta_a, xi, theta_n, Fo_actual):
     save_path = os.path.join(results_dir, "Comparison.png")
     plt.savefig(save_path, dpi=300, bbox_inches="tight")
     plt.show()
-
-
-#def error_analysis():
 
 
 
